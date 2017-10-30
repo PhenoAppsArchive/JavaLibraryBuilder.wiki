@@ -14,3 +14,18 @@ Get `javalib.jar` so that it is stored on your local filesystem.  If you clone t
 1. Select &ldquo;File&rdquo; | &ldquo;Project Structure...&rdquo; | &ldquo;app&rdquo; | &ldquo;Depencencies&rdquo;.
 2. Select &ldquo;+&rdquo; | &ldquo;3 Module Dependency&rdquo;.
 3. Select the subproject name you designated in step four, above (e.g., &ldquo;:javalib&rdquo;).
+
+## Edit `AndroidManifest.xml`
+Certain uses of `Dir` require the adding of the following element to `app/src/main/AndroidManifest.xml`:
+
+```xml
+<manifest . . .>
+    .
+    .
+    .
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    .
+    .
+    .
+</manifest>
+```
