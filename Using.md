@@ -16,7 +16,7 @@ Get `javalib.jar` so that it is stored on your local filesystem.  If you clone t
 3. Select the subproject name you designated in step four, above (e.g., &ldquo;:javalib&rdquo;).
 
 ## Edit `AndroidManifest.xml`
-Certain uses of `Dir` require the adding of the following element to `app/src/main/AndroidManifest.xml`:
+Certain uses of `PermissionDir` and uses of `Utils.get()` and `Utils.threadedGet()` require the adding of the following elements to `app/src/main/AndroidManifest.xml`:
 
 ```xml
 <manifest . . .>
@@ -24,6 +24,7 @@ Certain uses of `Dir` require the adding of the following element to `app/src/ma
     .
     .
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.INTERNET"               />
     .
     .
     .
