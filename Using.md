@@ -11,7 +11,7 @@ to `repositories`.
 ## Module `build.gradle` File
 Find the `dependencies` object.  Add
 ```javascript
-implementation 'org.phenoapps:javalib:1.0.2'
+implementation "org.phenoapps:javalib:1.0.2"
 ```
 to `dependencies`.
 
